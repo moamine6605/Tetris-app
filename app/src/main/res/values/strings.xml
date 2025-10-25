@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Tetris</string>
+    <string name="score_0">Score: 0</string>
+    <string name="lines_0">Lines: 0</string>
+</resources>
